@@ -1,0 +1,5 @@
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+hw7-decision    vacancies       0          75              150             75              -               -               -
+
+Consumer group 'hw7-decision' has no active members.

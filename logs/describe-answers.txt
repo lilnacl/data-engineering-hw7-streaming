@@ -1,0 +1,2 @@
+Topic: answers	TopicId: 1VBtRfWhTVaDx5A6gVbElw	PartitionCount: 1	ReplicationFactor: 1	Configs: min.insync.replicas=1
+	Topic: answers	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 

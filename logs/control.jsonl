@@ -1,0 +1,4 @@
+{"at": "2026-12-09T13:08:24.186Z", "event": "started", "prefix": "20261209T130823Z", "table": "streaming.answers_hw7", "expected": 150}
+{"at": "2026-12-09T13:09:47.937Z", "event": "model_killed", "pid": 14583, "processed": 75, "end_offset": 150, "committed_offset": 75, "lag": 75}
+{"at": "2026-12-09T13:11:50.168Z", "event": "model_restarted", "pid": 14732, "pause_seconds": 122.2339912919997, "group": "hw7-decision"}
+{"at": "2026-12-09T13:13:19.363Z", "event": "finished", "rows": 150, "passed": true}

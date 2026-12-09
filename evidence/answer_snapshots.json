@@ -1,0 +1,3692 @@
+[
+  {
+    "committed_at": "2026-12-09 13:08:26.722000",
+    "snapshot_id": 2123672274761073608,
+    "parent_id": null,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-2123672274761073608-0-16085bef-6d98-4946-8d7f-b83807802046.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2073"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "1"
+      ],
+      [
+        "total-files-size",
+        "2073"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:28.955000",
+    "snapshot_id": 8207332457179717643,
+    "parent_id": 2123672274761073608,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8207332457179717643-0-fc51c4b7-5ade-4591-8257-5cb025efeff3.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2156"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "3"
+      ],
+      [
+        "total-data-files",
+        "2"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "4"
+      ],
+      [
+        "total-files-size",
+        "4229"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:30.954000",
+    "snapshot_id": 1043266794916655814,
+    "parent_id": 8207332457179717643,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-1043266794916655814-0-f534393b-7684-4526-9cd6-d0ec124e7dd8.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2083"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "3"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "6"
+      ],
+      [
+        "total-files-size",
+        "6312"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:32.846000",
+    "snapshot_id": 4668566187638583278,
+    "parent_id": 1043266794916655814,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-4668566187638583278-0-0710ab53-32f6-4da8-889a-7f93024bd3aa.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "4"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "7"
+      ],
+      [
+        "total-files-size",
+        "8416"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:34.881000",
+    "snapshot_id": 6672774633093935478,
+    "parent_id": 4668566187638583278,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-6672774633093935478-0-7298d706-75f5-43b0-b61d-0a577af53f1c.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2073"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "5"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "8"
+      ],
+      [
+        "total-files-size",
+        "10489"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:36.999000",
+    "snapshot_id": 5132157837867034506,
+    "parent_id": 6672774633093935478,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-5132157837867034506-0-a3784d7a-bfdb-4fdf-9caf-0c3ea5642662.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2105"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "6"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "10"
+      ],
+      [
+        "total-files-size",
+        "12594"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:39.006000",
+    "snapshot_id": 768582086069878862,
+    "parent_id": 5132157837867034506,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-768582086069878862-0-5e3322c7-a20e-4681-8e21-f7ef67efda2f.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2119"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "7"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "12"
+      ],
+      [
+        "total-files-size",
+        "14713"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:41.152000",
+    "snapshot_id": 4404125498495222458,
+    "parent_id": 768582086069878862,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-4404125498495222458-0-45a73f0f-b035-42f7-af1f-a790e134b618.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "8"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "13"
+      ],
+      [
+        "total-files-size",
+        "16797"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:43.279000",
+    "snapshot_id": 8286591598802764593,
+    "parent_id": 4404125498495222458,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8286591598802764593-0-87171afd-a5c5-4bd2-aebe-cc09bb8a1797.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2143"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "9"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "15"
+      ],
+      [
+        "total-files-size",
+        "18940"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:45.349000",
+    "snapshot_id": 8566681724076353661,
+    "parent_id": 8286591598802764593,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8566681724076353661-0-4abb863c-085d-4b5e-9cb2-d1f307f22918.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "10"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "16"
+      ],
+      [
+        "total-files-size",
+        "21024"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:47.442000",
+    "snapshot_id": 4421508463376177475,
+    "parent_id": 8566681724076353661,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-4421508463376177475-0-64a15493-f667-43b4-9094-a125023d0402.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2175"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "3"
+      ],
+      [
+        "total-data-files",
+        "11"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "19"
+      ],
+      [
+        "total-files-size",
+        "23199"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:49.418000",
+    "snapshot_id": 7049801985023492262,
+    "parent_id": 4421508463376177475,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-7049801985023492262-0-0ad4e056-e3e6-4706-a369-178a70cf1d43.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "12"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "20"
+      ],
+      [
+        "total-files-size",
+        "25283"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:51.432000",
+    "snapshot_id": 5747422685120285881,
+    "parent_id": 7049801985023492262,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-5747422685120285881-0-cd86c62d-35b3-46e6-b894-2c81fd8eadbd.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2184"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "3"
+      ],
+      [
+        "total-data-files",
+        "13"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "23"
+      ],
+      [
+        "total-files-size",
+        "27467"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:53.798000",
+    "snapshot_id": 5527698638858100066,
+    "parent_id": 5747422685120285881,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-5527698638858100066-0-f3a47919-1295-475e-b9da-d4d6e269baff.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2119"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "14"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "25"
+      ],
+      [
+        "total-files-size",
+        "29586"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:55.972000",
+    "snapshot_id": 8005182175400449154,
+    "parent_id": 5527698638858100066,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8005182175400449154-0-25d508d3-4c8c-4639-b6ea-162d175bbf47.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2109"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "15"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "27"
+      ],
+      [
+        "total-files-size",
+        "31695"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:08:58.044000",
+    "snapshot_id": 1962697051591752994,
+    "parent_id": 8005182175400449154,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-1962697051591752994-0-62fff79b-52d9-4fdb-bff4-bee4685b709d.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2115"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "16"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "29"
+      ],
+      [
+        "total-files-size",
+        "33810"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:00.103000",
+    "snapshot_id": 8857609735435535617,
+    "parent_id": 1962697051591752994,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8857609735435535617-0-c3b2d6e2-7c21-4ac6-b8f5-ad8131721d5f.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2064"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "17"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "30"
+      ],
+      [
+        "total-files-size",
+        "35874"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:02.287000",
+    "snapshot_id": 5417434026284454541,
+    "parent_id": 8857609735435535617,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-5417434026284454541-0-147286b9-9896-4d1a-8b1f-4e5c6518802c.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2134"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "18"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "32"
+      ],
+      [
+        "total-files-size",
+        "38008"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:04.389000",
+    "snapshot_id": 5930926865368278439,
+    "parent_id": 5417434026284454541,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-5930926865368278439-0-7c41d68c-7651-4e61-b5ad-c74259c315af.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2135"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "19"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "34"
+      ],
+      [
+        "total-files-size",
+        "40143"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:06.463000",
+    "snapshot_id": 6416839695514117225,
+    "parent_id": 5930926865368278439,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-6416839695514117225-0-be8dddcf-31fe-431a-a7cd-12ad2bb3929b.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2149"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "3"
+      ],
+      [
+        "total-data-files",
+        "20"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "37"
+      ],
+      [
+        "total-files-size",
+        "42292"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:08.548000",
+    "snapshot_id": 2200008621731452964,
+    "parent_id": 6416839695514117225,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-2200008621731452964-0-3133bdeb-5a6b-498b-807e-3ff4ab1688d0.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2064"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "21"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "38"
+      ],
+      [
+        "total-files-size",
+        "44356"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:10.645000",
+    "snapshot_id": 1769852249896543496,
+    "parent_id": 2200008621731452964,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-1769852249896543496-0-b1a84756-343e-4bf5-a304-88a9041da918.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2109"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "22"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "40"
+      ],
+      [
+        "total-files-size",
+        "46465"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:12.731000",
+    "snapshot_id": 2824242145168009063,
+    "parent_id": 1769852249896543496,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-2824242145168009063-0-25ec1133-4899-495d-a7b4-d215dc00c0a5.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2085"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "23"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "42"
+      ],
+      [
+        "total-files-size",
+        "48550"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:14.718000",
+    "snapshot_id": 6718902866445165289,
+    "parent_id": 2824242145168009063,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-6718902866445165289-0-ec0dafad-49b6-4040-a81f-4337fcc7bc11.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "24"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "43"
+      ],
+      [
+        "total-files-size",
+        "50634"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:16.714000",
+    "snapshot_id": 8510616171515458420,
+    "parent_id": 6718902866445165289,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8510616171515458420-0-a67337ba-815a-4b31-b86b-1dc549c2cdd7.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "25"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "44"
+      ],
+      [
+        "total-files-size",
+        "52718"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:19.142000",
+    "snapshot_id": 6294305255180387822,
+    "parent_id": 8510616171515458420,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-6294305255180387822-0-39a887a9-0fe7-48ef-a72c-3a1f0b2885ea.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2180"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "3"
+      ],
+      [
+        "total-data-files",
+        "26"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "47"
+      ],
+      [
+        "total-files-size",
+        "54898"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:21.122000",
+    "snapshot_id": 4299915308629117577,
+    "parent_id": 6294305255180387822,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-4299915308629117577-0-698b4c2b-3d38-414c-80f9-bf16a8039021.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2119"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "27"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "49"
+      ],
+      [
+        "total-files-size",
+        "57017"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:23.079000",
+    "snapshot_id": 8500334454011775269,
+    "parent_id": 4299915308629117577,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8500334454011775269-0-6517909c-a431-4807-987e-2e8c0724be92.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "28"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "50"
+      ],
+      [
+        "total-files-size",
+        "59101"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:25.090000",
+    "snapshot_id": 5769480696513639070,
+    "parent_id": 8500334454011775269,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-5769480696513639070-0-5d0a1b2c-9b9c-4013-b678-79e6f4774732.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2115"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "29"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "52"
+      ],
+      [
+        "total-files-size",
+        "61216"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:27.202000",
+    "snapshot_id": 3339323650774337066,
+    "parent_id": 5769480696513639070,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-3339323650774337066-0-78e09aca-b88e-432f-8c4e-a754d2327f00.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2109"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "30"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "54"
+      ],
+      [
+        "total-files-size",
+        "63325"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:29.227000",
+    "snapshot_id": 772968611931600537,
+    "parent_id": 3339323650774337066,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-772968611931600537-0-a45315e6-d07e-4da9-9b97-d1d388722292.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2083"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "31"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "56"
+      ],
+      [
+        "total-files-size",
+        "65408"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:31.350000",
+    "snapshot_id": 8219999489901657845,
+    "parent_id": 772968611931600537,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8219999489901657845-0-888de78c-03f2-4ebd-974a-bd05a0aa8378.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2086"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "32"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "58"
+      ],
+      [
+        "total-files-size",
+        "67494"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:33.329000",
+    "snapshot_id": 2190344293931803736,
+    "parent_id": 8219999489901657845,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-2190344293931803736-0-f09422b8-2beb-487f-8bad-63f0c9133172.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2143"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "33"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "60"
+      ],
+      [
+        "total-files-size",
+        "69637"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:35.276000",
+    "snapshot_id": 3295211574275460448,
+    "parent_id": 2190344293931803736,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-3295211574275460448-0-f0934c3d-28fc-46b4-8052-2f1d3a303829.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "34"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "61"
+      ],
+      [
+        "total-files-size",
+        "71721"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:37.273000",
+    "snapshot_id": 8116173847323605709,
+    "parent_id": 3295211574275460448,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8116173847323605709-0-467b4da4-d90b-45c6-b7d7-c190d9b872fd.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2131"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "35"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "63"
+      ],
+      [
+        "total-files-size",
+        "73852"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:39.369000",
+    "snapshot_id": 579875921449085949,
+    "parent_id": 8116173847323605709,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-579875921449085949-0-f5e8717f-b54c-4356-8dc9-eb7f6f38d53d.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "36"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "64"
+      ],
+      [
+        "total-files-size",
+        "75936"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:41.418000",
+    "snapshot_id": 3266475230595405221,
+    "parent_id": 579875921449085949,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-3266475230595405221-0-d0ee6230-4490-4c9b-93a0-f8ad5ee0d03d.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2121"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "37"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "66"
+      ],
+      [
+        "total-files-size",
+        "78057"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:43.590000",
+    "snapshot_id": 8187390799884079390,
+    "parent_id": 3266475230595405221,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8187390799884079390-0-f26a28d3-9285-4151-bd98-adcb3e5b9d65.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2138"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "3"
+      ],
+      [
+        "total-data-files",
+        "38"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "69"
+      ],
+      [
+        "total-files-size",
+        "80195"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:45.635000",
+    "snapshot_id": 90684467727334983,
+    "parent_id": 8187390799884079390,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-90684467727334983-0-8723df5b-8ca4-4125-97dc-ed8d3f49acf2.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2143"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "39"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "71"
+      ],
+      [
+        "total-files-size",
+        "82338"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:47.762000",
+    "snapshot_id": 6063679784317116673,
+    "parent_id": 90684467727334983,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-6063679784317116673-0-29596ac2-c2d1-4588-9b27-0110c368ff89.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2093"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "40"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "73"
+      ],
+      [
+        "total-files-size",
+        "84431"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:09:49.845000",
+    "snapshot_id": 3455164456388637635,
+    "parent_id": 6063679784317116673,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-3455164456388637635-0-5a9c8e96-cf31-4681-8738-3feea77757e2.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2113"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "41"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "75"
+      ],
+      [
+        "total-files-size",
+        "86544"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:11:51.956000",
+    "snapshot_id": 4878080586040227381,
+    "parent_id": 3455164456388637635,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-4878080586040227381-0-acb2e80a-5f35-47b7-bc16-3c575083b146.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2064"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "42"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "76"
+      ],
+      [
+        "total-files-size",
+        "88608"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:11:53.948000",
+    "snapshot_id": 2937293977769207596,
+    "parent_id": 4878080586040227381,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-2937293977769207596-0-1358773d-36f2-4a74-84bf-cfafc31aef9e.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2175"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "3"
+      ],
+      [
+        "total-data-files",
+        "43"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "79"
+      ],
+      [
+        "total-files-size",
+        "90783"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:11:56.031000",
+    "snapshot_id": 441073770649513569,
+    "parent_id": 2937293977769207596,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-441073770649513569-0-a203dc82-de14-44dc-ba7d-b3b704a6ea2d.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2131"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "44"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "81"
+      ],
+      [
+        "total-files-size",
+        "92914"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:11:58.072000",
+    "snapshot_id": 3158333024767888547,
+    "parent_id": 441073770649513569,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-3158333024767888547-0-f31887fd-630d-4783-8591-a82f7e1b5843.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2131"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "45"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "83"
+      ],
+      [
+        "total-files-size",
+        "95045"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:00.093000",
+    "snapshot_id": 1880691827377709799,
+    "parent_id": 3158333024767888547,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-1880691827377709799-0-d09d5e0e-cfae-4722-9c8d-d4ebeb6a112a.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2133"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "46"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "85"
+      ],
+      [
+        "total-files-size",
+        "97178"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:02.060000",
+    "snapshot_id": 2709958812638306654,
+    "parent_id": 1880691827377709799,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-2709958812638306654-0-2499f51a-db6d-4f1c-b36e-59fc0ab86596.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2108"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "47"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "87"
+      ],
+      [
+        "total-files-size",
+        "99286"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:04.239000",
+    "snapshot_id": 8435278065970436844,
+    "parent_id": 2709958812638306654,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8435278065970436844-0-2e823927-344d-45fb-b0d0-4bded9d09482.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2115"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "48"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "89"
+      ],
+      [
+        "total-files-size",
+        "101401"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:06.285000",
+    "snapshot_id": 7169287523282027397,
+    "parent_id": 8435278065970436844,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-7169287523282027397-0-5b4908a1-14d7-4bb6-b989-1d2b3cfae30b.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2143"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "49"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "91"
+      ],
+      [
+        "total-files-size",
+        "103544"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:08.346000",
+    "snapshot_id": 3222963025108550791,
+    "parent_id": 7169287523282027397,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-3222963025108550791-0-ac934996-a793-4b16-a964-09ff946f7108.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2109"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "50"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "93"
+      ],
+      [
+        "total-files-size",
+        "105653"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:10.508000",
+    "snapshot_id": 282956556199859628,
+    "parent_id": 3222963025108550791,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-282956556199859628-0-96c48dbe-0408-4c5a-8719-8d3bccc2a836.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2115"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "51"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "95"
+      ],
+      [
+        "total-files-size",
+        "107768"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:12.540000",
+    "snapshot_id": 4524843890277272877,
+    "parent_id": 282956556199859628,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-4524843890277272877-0-b3f0a7c3-0db2-4717-8c78-5df33109c203.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2104"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "52"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "96"
+      ],
+      [
+        "total-files-size",
+        "109872"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:14.647000",
+    "snapshot_id": 6593142864557684604,
+    "parent_id": 4524843890277272877,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-6593142864557684604-0-7140e9ab-8a6e-4a49-90bc-f905f0004575.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2143"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "53"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "98"
+      ],
+      [
+        "total-files-size",
+        "112015"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:16.671000",
+    "snapshot_id": 8141058702794647007,
+    "parent_id": 6593142864557684604,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8141058702794647007-0-b0f94ea1-6bd3-4cec-a39d-adcdcd31218a.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "54"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "99"
+      ],
+      [
+        "total-files-size",
+        "114099"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:18.777000",
+    "snapshot_id": 2391987330183344367,
+    "parent_id": 8141058702794647007,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-2391987330183344367-0-44272b1e-5348-4092-ad06-798cb7529ff4.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2131"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "55"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "101"
+      ],
+      [
+        "total-files-size",
+        "116230"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:20.770000",
+    "snapshot_id": 1867731566510352997,
+    "parent_id": 2391987330183344367,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-1867731566510352997-0-002e4285-2b9f-439d-8791-13ce98e3d4d3.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2115"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "56"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "103"
+      ],
+      [
+        "total-files-size",
+        "118345"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:22.870000",
+    "snapshot_id": 5859945300427717625,
+    "parent_id": 1867731566510352997,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-5859945300427717625-0-ddabf590-b5c4-40b3-afe1-6f84c002e29f.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2119"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "57"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "105"
+      ],
+      [
+        "total-files-size",
+        "120464"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:24.877000",
+    "snapshot_id": 3566730574822119121,
+    "parent_id": 5859945300427717625,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-3566730574822119121-0-2850fc71-2f60-438f-b71f-961e1afa2684.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "58"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "106"
+      ],
+      [
+        "total-files-size",
+        "122548"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:27.078000",
+    "snapshot_id": 8624143503573388970,
+    "parent_id": 3566730574822119121,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8624143503573388970-0-3a65fc5a-a171-4406-a49e-27103e5275e9.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2175"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "3"
+      ],
+      [
+        "total-data-files",
+        "59"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "109"
+      ],
+      [
+        "total-files-size",
+        "124723"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:29.220000",
+    "snapshot_id": 8432229429781540595,
+    "parent_id": 8624143503573388970,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8432229429781540595-0-f5a46568-fb26-42af-af88-63cb54237c9e.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "60"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "110"
+      ],
+      [
+        "total-files-size",
+        "126807"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:31.457000",
+    "snapshot_id": 7432564522501246464,
+    "parent_id": 8432229429781540595,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-7432564522501246464-0-0293633a-0153-4eb6-9159-733c3144c803.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2106"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "61"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "112"
+      ],
+      [
+        "total-files-size",
+        "128913"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:33.466000",
+    "snapshot_id": 6862600706170364297,
+    "parent_id": 7432564522501246464,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-6862600706170364297-0-5b39c666-03e1-48ab-8a99-e9fcf0c09f0b.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2109"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "62"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "114"
+      ],
+      [
+        "total-files-size",
+        "131022"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:35.490000",
+    "snapshot_id": 7827544494202535981,
+    "parent_id": 6862600706170364297,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-7827544494202535981-0-1248496d-13a0-4ce5-a0af-2d2b3468ca39.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2115"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "63"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "116"
+      ],
+      [
+        "total-files-size",
+        "133137"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:37.665000",
+    "snapshot_id": 791193331021695441,
+    "parent_id": 7827544494202535981,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-791193331021695441-0-56a8664e-0faa-4c44-b57c-83eec9fde2db.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2129"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "64"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "118"
+      ],
+      [
+        "total-files-size",
+        "135266"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:39.739000",
+    "snapshot_id": 5225932883746150934,
+    "parent_id": 791193331021695441,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-5225932883746150934-0-9b1dcceb-de4e-45bf-bc47-73e29b14f8a0.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2115"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "65"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "120"
+      ],
+      [
+        "total-files-size",
+        "137381"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:41.768000",
+    "snapshot_id": 1738365289848897952,
+    "parent_id": 5225932883746150934,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-1738365289848897952-0-7a068b9c-12a4-4ff5-89bf-5c1273dfb398.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "66"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "121"
+      ],
+      [
+        "total-files-size",
+        "139465"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:43.907000",
+    "snapshot_id": 6783490484453899694,
+    "parent_id": 1738365289848897952,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-6783490484453899694-0-934a151d-bbfa-40c6-a1e3-1602fa05b3c5.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2119"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "67"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "123"
+      ],
+      [
+        "total-files-size",
+        "141584"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:46.157000",
+    "snapshot_id": 925876634510997835,
+    "parent_id": 6783490484453899694,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-925876634510997835-0-5eca2ce7-85a3-4d21-bb2a-75fbcc9bb37a.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2095"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "68"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "125"
+      ],
+      [
+        "total-files-size",
+        "143679"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:48.301000",
+    "snapshot_id": 8718816567833785936,
+    "parent_id": 925876634510997835,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-8718816567833785936-0-a0b23c3c-6717-4971-8c9a-de8644ed556f.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2113"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "69"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "127"
+      ],
+      [
+        "total-files-size",
+        "145792"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:50.335000",
+    "snapshot_id": 1848076050313889657,
+    "parent_id": 8718816567833785936,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-1848076050313889657-0-c6326b7c-4c5d-4624-a117-1f6d18b04f73.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2137"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "70"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "129"
+      ],
+      [
+        "total-files-size",
+        "147929"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:52.634000",
+    "snapshot_id": 2624852508438477501,
+    "parent_id": 1848076050313889657,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-2624852508438477501-0-b4c4a4d8-4408-4f15-a70a-e84ff6016359.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "71"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "130"
+      ],
+      [
+        "total-files-size",
+        "150013"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:54.715000",
+    "snapshot_id": 7371908732810074757,
+    "parent_id": 2624852508438477501,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-7371908732810074757-0-9b19d9fc-7f18-4503-8d01-3ce6f790687b.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2119"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "72"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "132"
+      ],
+      [
+        "total-files-size",
+        "152132"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:56.830000",
+    "snapshot_id": 5884533271863787188,
+    "parent_id": 7371908732810074757,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-5884533271863787188-0-0dcacc38-7f63-4ad1-bc26-613b4b29c394.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "73"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "133"
+      ],
+      [
+        "total-files-size",
+        "154216"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:12:58.971000",
+    "snapshot_id": 1671033602664977112,
+    "parent_id": 5884533271863787188,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-1671033602664977112-0-f2826ba8-e735-4b5c-ad8e-ebb3935b2569.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2115"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "74"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "135"
+      ],
+      [
+        "total-files-size",
+        "156331"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:13:01.104000",
+    "snapshot_id": 6559978587456007500,
+    "parent_id": 1671033602664977112,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-6559978587456007500-0-b32c9379-6b0d-4027-bd0a-424f309a85d0.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2117"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "75"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "137"
+      ],
+      [
+        "total-files-size",
+        "158448"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:13:03.215000",
+    "snapshot_id": 3133499568776107647,
+    "parent_id": 6559978587456007500,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-3133499568776107647-0-61f905e2-dd25-41ba-940a-41991d4174a5.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2119"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "76"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "139"
+      ],
+      [
+        "total-files-size",
+        "160567"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:13:05.331000",
+    "snapshot_id": 5316523573148986152,
+    "parent_id": 3133499568776107647,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-5316523573148986152-0-7aaf6ef9-bb95-4c95-96df-0518f0436af1.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2105"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "77"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "141"
+      ],
+      [
+        "total-files-size",
+        "162672"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:13:07.382000",
+    "snapshot_id": 5160283941254029904,
+    "parent_id": 5316523573148986152,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-5160283941254029904-0-24b87c03-827f-4ad5-a10c-294a348c8578.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2143"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "78"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "143"
+      ],
+      [
+        "total-files-size",
+        "164815"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:13:09.398000",
+    "snapshot_id": 3400623084242490200,
+    "parent_id": 5160283941254029904,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-3400623084242490200-0-ff10556a-9c2c-42bd-becf-34ea0adf56ca.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "79"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "144"
+      ],
+      [
+        "total-files-size",
+        "166899"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:13:11.468000",
+    "snapshot_id": 6441190490912241767,
+    "parent_id": 3400623084242490200,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-6441190490912241767-0-d9e0d3ae-d28b-4948-a35e-6d1ffc4ce084.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2131"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "2"
+      ],
+      [
+        "total-data-files",
+        "80"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "146"
+      ],
+      [
+        "total-files-size",
+        "169030"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:13:13.730000",
+    "snapshot_id": 4777910157480855961,
+    "parent_id": 6441190490912241767,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-4777910157480855961-0-45253ec9-68c0-4416-ba3e-3fb426bdf4c6.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2184"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "3"
+      ],
+      [
+        "total-data-files",
+        "81"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "149"
+      ],
+      [
+        "total-files-size",
+        "171214"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-09 13:13:15.955000",
+    "snapshot_id": 6919610608067393377,
+    "parent_id": 4777910157480855961,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/snap-6919610608067393377-0-64118453-6f1a-498f-a830-6d6c0289647d.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "2084"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "1"
+      ],
+      [
+        "total-data-files",
+        "82"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "150"
+      ],
+      [
+        "total-files-size",
+        "173298"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  }
+]

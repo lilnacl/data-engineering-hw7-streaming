@@ -1,0 +1,3 @@
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+hw7-sink        answers         0          75              75              0               rdkafka-2e9dc2ec-4cdf-42d1-bebb-a3f9efd25ff5 /172.23.0.1     rdkafka

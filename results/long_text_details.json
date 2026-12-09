@@ -1,0 +1,870 @@
+[
+  {
+    "vacancy_id": 106662282,
+    "name": "Go+PHP разработчик в команду электричек сервиса путешествий",
+    "raw_chars": 6402,
+    "plain_chars": 6402,
+    "parts": 4,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 1.4863994580009603,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 2347,
+          "output_tokens": 11,
+          "seconds": 1.486305333004566
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 1.5698389999961364,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 738,
+          "output_tokens": 11,
+          "seconds": 0.16841679200297222
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 821,
+          "output_tokens": 11,
+          "seconds": 0.48404362500150455
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 822,
+          "output_tokens": 11,
+          "seconds": 0.48784987500403076
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 723,
+          "output_tokens": 11,
+          "seconds": 0.4294059579988243
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106633548,
+    "name": "Python\\Go разработчик",
+    "raw_chars": 6144,
+    "plain_chars": 6144,
+    "parts": 4,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 0.9926278330021887,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 2100,
+          "output_tokens": 11,
+          "seconds": 0.9925528329986264
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 1.6846563750004862,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 749,
+          "output_tokens": 11,
+          "seconds": 0.4452770830030204
+        },
+        {
+          "value": "удалённо",
+          "prompt_tokens": 739,
+          "output_tokens": 13,
+          "seconds": 0.4565470829984406
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 747,
+          "output_tokens": 11,
+          "seconds": 0.44423837499925867
+        },
+        {
+          "value": "не указано",
+          "prompt_tokens": 569,
+          "output_tokens": 12,
+          "seconds": 0.3385002919967519
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 97320862,
+    "name": "Tech Lead Golang",
+    "raw_chars": 5653,
+    "plain_chars": 5653,
+    "parts": 4,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 1.240242790998309,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 1963,
+          "output_tokens": 11,
+          "seconds": 1.2401894170034211
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 1.2494938329982688,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 750,
+          "output_tokens": 11,
+          "seconds": 0.11758408300374867
+        },
+        {
+          "value": "удалённо",
+          "prompt_tokens": 759,
+          "output_tokens": 13,
+          "seconds": 0.46012708300258964
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 726,
+          "output_tokens": 11,
+          "seconds": 0.42191720900154905
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 414,
+          "output_tokens": 11,
+          "seconds": 0.24977045800187625
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106580478,
+    "name": "Go developer в команду единой выдачи сервиса путешествий",
+    "raw_chars": 5129,
+    "plain_chars": 5129,
+    "parts": 4,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 0.8023505409946665,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 1842,
+          "output_tokens": 11,
+          "seconds": 0.8022852909998619
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 1.5459404590001213,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 748,
+          "output_tokens": 11,
+          "seconds": 0.44585245799680706
+        },
+        {
+          "value": "офис",
+          "prompt_tokens": 773,
+          "output_tokens": 11,
+          "seconds": 0.4633692499992321
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 771,
+          "output_tokens": 11,
+          "seconds": 0.4653827499932959
+        },
+        {
+          "value": "не указано",
+          "prompt_tokens": 285,
+          "output_tokens": 12,
+          "seconds": 0.17125462499825517
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106379403,
+    "name": "Go/Python developer (с Kubernetes) в команду DevCore сервиса путешествий",
+    "raw_chars": 4950,
+    "plain_chars": 4950,
+    "parts": 3,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 1.1133629159958218,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 1753,
+          "output_tokens": 11,
+          "seconds": 1.1133046670001931
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 0.9898118749988498,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 738,
+          "output_tokens": 11,
+          "seconds": 0.11471091600105865
+        },
+        {
+          "value": "не указано",
+          "prompt_tokens": 736,
+          "output_tokens": 12,
+          "seconds": 0.4320861669984879
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 762,
+          "output_tokens": 11,
+          "seconds": 0.4429178749996936
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 105952629,
+    "name": "Go developer в команду отелей сервиса путешествий",
+    "raw_chars": 4435,
+    "plain_chars": 4435,
+    "parts": 3,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 0.6502848329982953,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 1602,
+          "output_tokens": 11,
+          "seconds": 0.6502172500040615
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 1.2330546250013867,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 755,
+          "output_tokens": 11,
+          "seconds": 0.4446274590009125
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 743,
+          "output_tokens": 11,
+          "seconds": 0.4405025410014787
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 587,
+          "output_tokens": 11,
+          "seconds": 0.34785362500406336
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106018958,
+    "name": "Golang разработчик",
+    "raw_chars": 4387,
+    "plain_chars": 4387,
+    "parts": 3,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 0.9160363750052056,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 1463,
+          "output_tokens": 11,
+          "seconds": 0.9159833329977118
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 0.8389817079951172,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 704,
+          "output_tokens": 11,
+          "seconds": 0.1107268749983632
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 703,
+          "output_tokens": 11,
+          "seconds": 0.41896633400028804
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 511,
+          "output_tokens": 11,
+          "seconds": 0.3091961249956512
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106563738,
+    "name": "Go Developer в команду автоматизации отчётности в сервис путешествий",
+    "raw_chars": 4123,
+    "plain_chars": 4123,
+    "parts": 3,
+    "whole": {
+      "value": "офис",
+      "seconds": 0.6244613750022836,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 1514,
+          "output_tokens": 11,
+          "seconds": 0.6244040419987869
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 1.206720458001655,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 723,
+          "output_tokens": 11,
+          "seconds": 0.44361429099808447
+        },
+        {
+          "value": "офис",
+          "prompt_tokens": 786,
+          "output_tokens": 11,
+          "seconds": 0.467247958004009
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 486,
+          "output_tokens": 11,
+          "seconds": 0.29578987500281073
+        }
+      ]
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 107256703,
+    "name": "Разработчик Java, Rust, Golang, Python (Middle)",
+    "raw_chars": 4056,
+    "plain_chars": 4056,
+    "parts": 3,
+    "whole": {
+      "value": "не указано",
+      "seconds": 0.893789249996189,
+      "parts": [
+        {
+          "value": "не указано",
+          "prompt_tokens": 1406,
+          "output_tokens": 12,
+          "seconds": 0.8937436250052997
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 0.7722579169931123,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 719,
+          "output_tokens": 11,
+          "seconds": 0.11310033300105715
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 704,
+          "output_tokens": 11,
+          "seconds": 0.39867149999918183
+        },
+        {
+          "value": "не указано",
+          "prompt_tokens": 434,
+          "output_tokens": 12,
+          "seconds": 0.2604031250011758
+        }
+      ]
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 104067744,
+    "name": "Golang developer",
+    "raw_chars": 3956,
+    "plain_chars": 3956,
+    "parts": 3,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 0.5401333330009948,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 1401,
+          "output_tokens": 11,
+          "seconds": 0.5400701670005219
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 1.1133170829998562,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 714,
+          "output_tokens": 11,
+          "seconds": 0.42488616699847626
+        },
+        {
+          "value": "офис",
+          "prompt_tokens": 744,
+          "output_tokens": 11,
+          "seconds": 0.45003141699999105
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 407,
+          "output_tokens": 11,
+          "seconds": 0.2383350829986739
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106472221,
+    "name": "Middle/Middle+ Go developer (команда Deckhouse Delivery)",
+    "raw_chars": 3731,
+    "plain_chars": 3731,
+    "parts": 3,
+    "whole": {
+      "value": "удалённо",
+      "seconds": 0.8345528329955414,
+      "parts": [
+        {
+          "value": "удалённо",
+          "prompt_tokens": 1326,
+          "output_tokens": 13,
+          "seconds": 0.834509958003764
+        }
+      ]
+    },
+    "chunks": {
+      "value": "удалённо",
+      "seconds": 0.750132000001031,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 711,
+          "output_tokens": 11,
+          "seconds": 0.09960462500021094
+        },
+        {
+          "value": "офис",
+          "prompt_tokens": 732,
+          "output_tokens": 11,
+          "seconds": 0.41806695799459703
+        },
+        {
+          "value": "удалённо",
+          "prompt_tokens": 371,
+          "output_tokens": 13,
+          "seconds": 0.232388374999573
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106631661,
+    "name": "Go+PHP developer в команду авиа",
+    "raw_chars": 3701,
+    "plain_chars": 3701,
+    "parts": 3,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 0.5144432080051047,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 1371,
+          "output_tokens": 11,
+          "seconds": 0.514388957999472
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 1.1095591249977588,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 733,
+          "output_tokens": 11,
+          "seconds": 0.4454505829999107
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 773,
+          "output_tokens": 11,
+          "seconds": 0.4651190000004135
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 335,
+          "output_tokens": 11,
+          "seconds": 0.1989095000026282
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106563679,
+    "name": "Go разработчик в команду кросс-сейла",
+    "raw_chars": 3649,
+    "plain_chars": 3649,
+    "parts": 3,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 0.8583067500003381,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 1372,
+          "output_tokens": 11,
+          "seconds": 0.8582595420011785
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 0.7595388749978156,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 758,
+          "output_tokens": 11,
+          "seconds": 0.09562004100007471
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 784,
+          "output_tokens": 11,
+          "seconds": 0.46367758300038986
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 326,
+          "output_tokens": 11,
+          "seconds": 0.2001658330045757
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 102167698,
+    "name": "Senior Golang Developer (Backend)",
+    "raw_chars": 3570,
+    "plain_chars": 3570,
+    "parts": 3,
+    "whole": {
+      "value": "офис",
+      "seconds": 0.4450859579956159,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 1255,
+          "output_tokens": 11,
+          "seconds": 0.4450236669945298
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 1.0369185829986236,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 700,
+          "output_tokens": 11,
+          "seconds": 0.42914208299771417
+        },
+        {
+          "value": "офис",
+          "prompt_tokens": 721,
+          "output_tokens": 11,
+          "seconds": 0.4231875420009601
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 297,
+          "output_tokens": 11,
+          "seconds": 0.1844976249994943
+        }
+      ]
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 106882704,
+    "name": "C-разработчик в команду Network",
+    "raw_chars": 3365,
+    "plain_chars": 3365,
+    "parts": 2,
+    "whole": {
+      "value": "удалённо",
+      "seconds": 0.7772255000018049,
+      "parts": [
+        {
+          "value": "удалённо",
+          "prompt_tokens": 1227,
+          "output_tokens": 13,
+          "seconds": 0.7771767079975689
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 0.5505110420053825,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 702,
+          "output_tokens": 11,
+          "seconds": 0.09744295899872668
+        },
+        {
+          "value": "удалённо",
+          "prompt_tokens": 753,
+          "output_tokens": 13,
+          "seconds": 0.4530036249998375
+        }
+      ]
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 107279601,
+    "name": "Ведущий специалист",
+    "raw_chars": 3310,
+    "plain_chars": 3310,
+    "parts": 2,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 0.3915547090000473,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 1186,
+          "output_tokens": 11,
+          "seconds": 0.39150541699928
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 0.8565127080000821,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 730,
+          "output_tokens": 11,
+          "seconds": 0.44684699999925215
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 695,
+          "output_tokens": 11,
+          "seconds": 0.4096125420037424
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106140983,
+    "name": "Junior+/Middle Golang разработчик",
+    "raw_chars": 3283,
+    "plain_chars": 3283,
+    "parts": 2,
+    "whole": {
+      "value": "офис",
+      "seconds": 0.7331845419976162,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 1192,
+          "output_tokens": 11,
+          "seconds": 0.7331395420042099
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 0.5194752499955939,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 712,
+          "output_tokens": 11,
+          "seconds": 0.09797066600003745
+        },
+        {
+          "value": "офис",
+          "prompt_tokens": 711,
+          "output_tokens": 11,
+          "seconds": 0.4214387079991866
+        }
+      ]
+    },
+    "changed": true
+  },
+  {
+    "vacancy_id": 107154505,
+    "name": "Senior Golang-разработчик (DevPlatform)",
+    "raw_chars": 3228,
+    "plain_chars": 3228,
+    "parts": 2,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 0.41727179100416834,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 1200,
+          "output_tokens": 11,
+          "seconds": 0.4172167910001008
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 0.8804886249999981,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 729,
+          "output_tokens": 11,
+          "seconds": 0.44630762500310084
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 709,
+          "output_tokens": 11,
+          "seconds": 0.43412487499881536
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 107154152,
+    "name": "Senior Golang Developer (хранилище)",
+    "raw_chars": 3217,
+    "plain_chars": 3217,
+    "parts": 2,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 0.6911628330053645,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 1136,
+          "output_tokens": 11,
+          "seconds": 0.6910866250036634
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 0.499824250000529,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 702,
+          "output_tokens": 11,
+          "seconds": 0.09925795799790649
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 673,
+          "output_tokens": 11,
+          "seconds": 0.40050570799940033
+        }
+      ]
+    },
+    "changed": false
+  },
+  {
+    "vacancy_id": 106789523,
+    "name": "Go разработчик / Golang Developer (Middle+)",
+    "raw_chars": 3152,
+    "plain_chars": 3152,
+    "parts": 2,
+    "whole": {
+      "value": "гибрид",
+      "seconds": 0.4265873750046012,
+      "parts": [
+        {
+          "value": "гибрид",
+          "prompt_tokens": 1285,
+          "output_tokens": 11,
+          "seconds": 0.42653525000059744
+        }
+      ]
+    },
+    "chunks": {
+      "value": "гибрид",
+      "seconds": 0.9159137079986976,
+      "parts": [
+        {
+          "value": "офис",
+          "prompt_tokens": 806,
+          "output_tokens": 11,
+          "seconds": 0.48875537499407073
+        },
+        {
+          "value": "гибрид",
+          "prompt_tokens": 727,
+          "output_tokens": 11,
+          "seconds": 0.4271050829993328
+        }
+      ]
+    },
+    "changed": false
+  }
+]

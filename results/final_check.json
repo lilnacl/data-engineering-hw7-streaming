@@ -1,0 +1,37 @@
+{
+  "prefix": "20261209T130823Z",
+  "table": "streaming.answers_hw7",
+  "location": "s3://hh-hw6/hw7/20261209T130823Z/answers",
+  "sent": 150,
+  "iceberg_rows": 150,
+  "unique_ids": 150,
+  "missing_ids": [],
+  "extra_ids": [],
+  "duplicates": {},
+  "pause_seconds": 122.2339912919997,
+  "paused_offset": 75,
+  "first_offset_after_restart": 75,
+  "restart_committed_offset": 75,
+  "final_vacancies": {
+    "end_offset": 150,
+    "committed_offset": 150,
+    "lag": 0
+  },
+  "final_answers": {
+    "end_offset": 150,
+    "committed_offset": 150,
+    "lag": 0
+  },
+  "total_seconds": 292.68258854199667,
+  "active_seconds": 170.44859724999696,
+  "vacancies_per_active_minute": 52.80184258013986,
+  "vacancies_per_total_minute": 30.750035541347554,
+  "hw6_tables_unchanged": true,
+  "answer_columns": [
+    "vacancy_id",
+    "grade",
+    "work_format",
+    "model",
+    "answered_at"
+  ]
+}

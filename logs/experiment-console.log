@@ -1,0 +1,21 @@
+1/20: 106662282 whole=гибрид chunks=гибрид
+2/20: 106633548 whole=гибрид chunks=гибрид
+3/20: 97320862 whole=гибрид chunks=гибрид
+4/20: 106580478 whole=гибрид chunks=гибрид
+5/20: 106379403 whole=гибрид chunks=гибрид
+6/20: 105952629 whole=гибрид chunks=гибрид
+7/20: 106018958 whole=гибрид chunks=гибрид
+8/20: 106563738 whole=офис chunks=гибрид
+9/20: 107256703 whole=не указано chunks=гибрид
+10/20: 104067744 whole=гибрид chunks=гибрид
+11/20: 106472221 whole=удалённо chunks=удалённо
+12/20: 106631661 whole=гибрид chunks=гибрид
+13/20: 106563679 whole=гибрид chunks=гибрид
+14/20: 102167698 whole=офис chunks=гибрид
+15/20: 106882704 whole=удалённо chunks=гибрид
+16/20: 107279601 whole=гибрид chunks=гибрид
+17/20: 106140983 whole=офис chunks=гибрид
+18/20: 107154505 whole=гибрид chunks=гибрид
+19/20: 107154152 whole=гибрид chunks=гибрид
+20/20: 106789523 whole=гибрид chunks=гибрид
+{'model': 'qwen3:1.7b', 'sample': '20 самых длинных исходных description среди сохранённых 150 вакансий', 'count': 20, 'changed': 5, 'whole_seconds': 15.349064204005117, 'chunks_seconds': 20.082947498980502, 'time_ratio': 1.3084151080520041, 'wall_seconds': 35.44295637500181, 'chunk_chars': 1800, 'overlap_chars': 200, 'warmup_excluded': True}

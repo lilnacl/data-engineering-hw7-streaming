@@ -1,0 +1,482 @@
+[
+  {
+    "elapsed_seconds": 0.08251104199734982,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 0,
+      "committed_offset": 0,
+      "lag": 0
+    },
+    "answers": {
+      "end_offset": 0,
+      "committed_offset": 0,
+      "lag": 0
+    },
+    "iceberg_rows": 0,
+    "not_in_iceberg": 0
+  },
+  {
+    "elapsed_seconds": 10.133715874995687,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 9,
+      "lag": 141
+    },
+    "answers": {
+      "end_offset": 9,
+      "committed_offset": 7,
+      "lag": 2
+    },
+    "iceberg_rows": 7,
+    "not_in_iceberg": 143
+  },
+  {
+    "elapsed_seconds": 20.232190208997054,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 16,
+      "lag": 134
+    },
+    "answers": {
+      "end_offset": 16,
+      "committed_offset": 15,
+      "lag": 1
+    },
+    "iceberg_rows": 15,
+    "not_in_iceberg": 135
+  },
+  {
+    "elapsed_seconds": 30.27058858399687,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 27,
+      "lag": 123
+    },
+    "answers": {
+      "end_offset": 27,
+      "committed_offset": 25,
+      "lag": 2
+    },
+    "iceberg_rows": 25,
+    "not_in_iceberg": 125
+  },
+  {
+    "elapsed_seconds": 40.35179987499578,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 35,
+      "lag": 115
+    },
+    "answers": {
+      "end_offset": 35,
+      "committed_offset": 32,
+      "lag": 3
+    },
+    "iceberg_rows": 32,
+    "not_in_iceberg": 118
+  },
+  {
+    "elapsed_seconds": 50.45827620899945,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 44,
+      "lag": 106
+    },
+    "answers": {
+      "end_offset": 44,
+      "committed_offset": 42,
+      "lag": 2
+    },
+    "iceberg_rows": 42,
+    "not_in_iceberg": 108
+  },
+  {
+    "elapsed_seconds": 60.59710004199587,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 52,
+      "lag": 98
+    },
+    "answers": {
+      "end_offset": 52,
+      "committed_offset": 50,
+      "lag": 2
+    },
+    "iceberg_rows": 50,
+    "not_in_iceberg": 100
+  },
+  {
+    "elapsed_seconds": 70.66440870899532,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 61,
+      "lag": 89
+    },
+    "answers": {
+      "end_offset": 61,
+      "committed_offset": 60,
+      "lag": 1
+    },
+    "iceberg_rows": 60,
+    "not_in_iceberg": 90
+  },
+  {
+    "elapsed_seconds": 80.73597879199951,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 71,
+      "lag": 79
+    },
+    "answers": {
+      "end_offset": 71,
+      "committed_offset": 69,
+      "lag": 2
+    },
+    "iceberg_rows": 69,
+    "not_in_iceberg": 81
+  },
+  {
+    "elapsed_seconds": 86.07872291700187,
+    "phase": "paused",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 96.13153074999718,
+    "phase": "paused",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 106.24414295899624,
+    "phase": "paused",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 116.35815100000036,
+    "phase": "paused",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 126.48152791699977,
+    "phase": "paused",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 136.607783499996,
+    "phase": "paused",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 146.6814508749958,
+    "phase": "paused",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 156.7237324999951,
+    "phase": "paused",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 166.8006186249986,
+    "phase": "paused",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 176.90049537499726,
+    "phase": "paused",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 186.9577522499967,
+    "phase": "paused",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 197.02507262500148,
+    "phase": "paused",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 206.09794704199885,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 75,
+      "lag": 75
+    },
+    "answers": {
+      "end_offset": 75,
+      "committed_offset": 75,
+      "lag": 0
+    },
+    "iceberg_rows": 75,
+    "not_in_iceberg": 75
+  },
+  {
+    "elapsed_seconds": 216.2071952499973,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 86,
+      "lag": 64
+    },
+    "answers": {
+      "end_offset": 86,
+      "committed_offset": 85,
+      "lag": 1
+    },
+    "iceberg_rows": 85,
+    "not_in_iceberg": 65
+  },
+  {
+    "elapsed_seconds": 226.30557158400188,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 95,
+      "lag": 55
+    },
+    "answers": {
+      "end_offset": 95,
+      "committed_offset": 93,
+      "lag": 2
+    },
+    "iceberg_rows": 93,
+    "not_in_iceberg": 57
+  },
+  {
+    "elapsed_seconds": 236.3878212089985,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 104,
+      "lag": 46
+    },
+    "answers": {
+      "end_offset": 104,
+      "committed_offset": 101,
+      "lag": 3
+    },
+    "iceberg_rows": 101,
+    "not_in_iceberg": 49
+  },
+  {
+    "elapsed_seconds": 246.50898666699504,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 112,
+      "lag": 38
+    },
+    "answers": {
+      "end_offset": 112,
+      "committed_offset": 110,
+      "lag": 2
+    },
+    "iceberg_rows": 110,
+    "not_in_iceberg": 40
+  },
+  {
+    "elapsed_seconds": 256.60053562499525,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 121,
+      "lag": 29
+    },
+    "answers": {
+      "end_offset": 121,
+      "committed_offset": 120,
+      "lag": 1
+    },
+    "iceberg_rows": 120,
+    "not_in_iceberg": 30
+  },
+  {
+    "elapsed_seconds": 266.7109060840012,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 129,
+      "lag": 21
+    },
+    "answers": {
+      "end_offset": 129,
+      "committed_offset": 129,
+      "lag": 0
+    },
+    "iceberg_rows": 129,
+    "not_in_iceberg": 21
+  },
+  {
+    "elapsed_seconds": 276.81009008399997,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 138,
+      "lag": 12
+    },
+    "answers": {
+      "end_offset": 138,
+      "committed_offset": 135,
+      "lag": 3
+    },
+    "iceberg_rows": 135,
+    "not_in_iceberg": 15
+  },
+  {
+    "elapsed_seconds": 286.94002570900193,
+    "phase": "running",
+    "vacancies": {
+      "end_offset": 150,
+      "committed_offset": 147,
+      "lag": 3
+    },
+    "answers": {
+      "end_offset": 147,
+      "committed_offset": 144,
+      "lag": 3
+    },
+    "iceberg_rows": 144,
+    "not_in_iceberg": 6
+  }
+]

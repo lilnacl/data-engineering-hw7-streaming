@@ -1,0 +1,52 @@
+[
+  {
+    "model": "qwen3:1.7b",
+    "case": "office",
+    "expected": "офис",
+    "value": "офис",
+    "prompt_tokens": 180,
+    "output_tokens": 8,
+    "seconds": 0.11379441699682502,
+    "correct": true
+  },
+  {
+    "model": "qwen3:1.7b",
+    "case": "hybrid",
+    "expected": "гибрид",
+    "value": "гибрид",
+    "prompt_tokens": 186,
+    "output_tokens": 8,
+    "seconds": 0.09675324999989243,
+    "correct": true
+  },
+  {
+    "model": "qwen3:1.7b",
+    "case": "remote",
+    "expected": "удалённо",
+    "value": "удалённо",
+    "prompt_tokens": 175,
+    "output_tokens": 10,
+    "seconds": 0.0945661670048139,
+    "correct": true
+  },
+  {
+    "model": "qwen3:1.7b",
+    "case": "unspecified",
+    "expected": "не указано",
+    "value": "не указано",
+    "prompt_tokens": 188,
+    "output_tokens": 9,
+    "seconds": 0.10376487499888754,
+    "correct": true
+  },
+  {
+    "model": "qwen3:1.7b",
+    "case": "real_hybrid",
+    "expected": "гибрид",
+    "value": "гибрид",
+    "prompt_tokens": 2332,
+    "output_tokens": 11,
+    "seconds": 0.1157712080021156,
+    "correct": true
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "model": "qwen3:1.7b",
+  "sample": "20 самых длинных исходных description среди сохранённых 150 вакансий",
+  "count": 20,
+  "changed": 5,
+  "whole_seconds": 15.349064204005117,
+  "chunks_seconds": 20.082947498980502,
+  "time_ratio": 1.3084151080520041,
+  "wall_seconds": 35.44295637500181,
+  "chunk_chars": 1800,
+  "overlap_chars": 200,
+  "warmup_excluded": true
+}

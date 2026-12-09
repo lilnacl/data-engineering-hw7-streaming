@@ -1,0 +1,33 @@
+t=0.1s phase=running offset=0 lag=0 iceberg=0
+t=10.1s phase=running offset=9 lag=141 iceberg=7
+t=20.2s phase=running offset=16 lag=134 iceberg=15
+t=30.3s phase=running offset=27 lag=123 iceberg=25
+t=40.3s phase=running offset=35 lag=115 iceberg=32
+t=50.4s phase=running offset=44 lag=106 iceberg=42
+t=60.6s phase=running offset=52 lag=98 iceberg=50
+t=70.6s phase=running offset=61 lag=89 iceberg=60
+t=80.7s phase=running offset=71 lag=79 iceberg=69
+Остановка: обработано 75, offset=75, lag=75
+t=83.7s phase=paused offset=75 lag=75 iceberg=75
+t=96.1s phase=paused offset=75 lag=75 iceberg=75
+t=106.2s phase=paused offset=75 lag=75 iceberg=75
+t=116.3s phase=paused offset=75 lag=75 iceberg=75
+t=126.4s phase=paused offset=75 lag=75 iceberg=75
+t=136.6s phase=paused offset=75 lag=75 iceberg=75
+t=146.6s phase=paused offset=75 lag=75 iceberg=75
+t=156.7s phase=paused offset=75 lag=75 iceberg=75
+t=166.8s phase=paused offset=75 lag=75 iceberg=75
+t=176.9s phase=paused offset=75 lag=75 iceberg=75
+t=186.9s phase=paused offset=75 lag=75 iceberg=75
+t=197.0s phase=paused offset=75 lag=75 iceberg=75
+Перезапуск после 122.234 с с той же группой
+t=203.8s phase=running offset=75 lag=75 iceberg=75
+t=216.2s phase=running offset=86 lag=64 iceberg=85
+t=226.3s phase=running offset=95 lag=55 iceberg=93
+t=236.3s phase=running offset=104 lag=46 iceberg=101
+t=246.5s phase=running offset=112 lag=38 iceberg=110
+t=256.6s phase=running offset=121 lag=29 iceberg=120
+t=266.7s phase=running offset=129 lag=21 iceberg=129
+t=276.8s phase=running offset=138 lag=12 iceberg=135
+t=286.9s phase=running offset=147 lag=3 iceberg=144
+Проверки пройдены: {"prefix": "20261209T130823Z", "table": "streaming.answers_hw7", "location": "s3://hh-hw6/hw7/20261209T130823Z/answers", "sent": 150, "iceberg_rows": 150, "unique_ids": 150, "missing_ids": [], "extra_ids": [], "duplicates": {}, "pause_seconds": 122.2339912919997, "paused_offset": 75, "first_offset_after_restart": 75, "restart_committed_offset": 75, "final_vacancies": {"end_offset": 150, "committed_offset": 150, "lag": 0}, "final_answers": {"end_offset": 150, "committed_offset": 150, "lag": 0}, "total_seconds": 292.68258854199667, "active_seconds": 170.44859724999696, "vacancies_per_active_minute": 52.80184258013986, "vacancies_per_total_minute": 30.750035541347554, "hw6_tables_unchanged": true, "answer_columns": ["vacancy_id", "grade", "work_format", "model", "answered_at"]}

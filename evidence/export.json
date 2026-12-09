@@ -1,0 +1,13 @@
+{
+  "file": "results/answers.jsonl",
+  "source_table": "streaming.answers_hw7",
+  "rows": 150,
+  "columns": [
+    "vacancy_id",
+    "grade",
+    "work_format",
+    "model",
+    "answered_at"
+  ],
+  "sha256": "d3a6ce8c4d007620d433038cefb7c2b3f05f4931940ac1890dbbb4ea7ae80277"
+}

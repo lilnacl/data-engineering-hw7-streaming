@@ -1,0 +1,5 @@
+{
+  "schema": "table {\n  1: vacancy_id: required long\n  2: grade: required string\n  3: work_format: required string\n  4: model: required string\n  5: answered_at: required string\n}",
+  "location": "s3://hh-hw6/hw7/20261209T130823Z/answers",
+  "metadata_location": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/00082-8c66584d-ce64-437e-9576-3892659cd4f5.metadata.json"
+}

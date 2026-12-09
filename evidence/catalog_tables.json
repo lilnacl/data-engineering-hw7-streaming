@@ -1,0 +1,18 @@
+[
+  {
+    "table": "bronze.vacancies",
+    "metadata_location": "s3://hh-hw6/20261208T111158Z/bronze/vacancies/metadata/00001-dc667e29-a3c2-4230-8151-f22918086b3b.metadata.json"
+  },
+  {
+    "table": "streaming.answers_hw7",
+    "metadata_location": "s3://hh-hw6/hw7/20261209T130823Z/answers/metadata/00082-8c66584d-ce64-437e-9576-3892659cd4f5.metadata.json"
+  },
+  {
+    "table": "silver.vacancies",
+    "metadata_location": "s3://hh-hw6/20261208T111158Z/silver/vacancies/metadata/00002-d9fcda0d-5d4d-4117-8350-f13b8acd5b34.metadata.json"
+  },
+  {
+    "table": "gold.stacks",
+    "metadata_location": "s3://hh-hw6/20261208T111158Z/gold/stacks/metadata/00003-01179073-dc03-44a3-bd6d-11c3f8c21da1.metadata.json"
+  }
+]
