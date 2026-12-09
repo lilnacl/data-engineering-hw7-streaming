@@ -1,0 +1,6 @@
+pyiceberg[pyarrow,sql-sqlite,pyiceberg-core]==0.12.0
+pyarrow==26.0.1
+requests==2.34.2
+confluent-kafka
+jsonschema
+pytest
